@@ -1,0 +1,14 @@
+# Build output (rebuilt from source any time)
+build
+mx.scratch
+*.elf
+*.bin
+*.hex
+*.map
+!.settings
+
+# macOS noise
+.DS_Store
+
+# Claude Code: your personal approvals stay local, shared rules are kept
+.claude/settings.local.json
