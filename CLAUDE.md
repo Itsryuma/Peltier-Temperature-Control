@@ -10,3 +10,5 @@ This folder is the **code** (STM32 NUCLEO-G491RE, bare-metal C, CMake + Ninja). 
 Session phrases: **"start peltier session"**, **"end peltier session"**, "where am I?", "quiz me on <concept>", "log this session". Their steps are in the vault rules above.
 
 The vault notes are the only project log. `PLAN.md`, `PROGRESS.md`, `LEARN.md` and `LEARN.html` here are archived (2026-10-04); don't update them. When code changes, update the matching note in the vault's `03 Firmware/` in the same session.
+
+**Git:** this folder is a git repo (build output is ignored). Commit whenever a step works, with a message like `Stage 2: read DS18B20 temperature over UART`. Before risky changes, check `git status` is clean so the change can be undone with `git restore`. Never force-push or rewrite history.
