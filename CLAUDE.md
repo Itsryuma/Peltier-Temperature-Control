@@ -11,4 +11,4 @@ Session phrases: **"start peltier session"**, **"end peltier session"**, "where 
 
 The vault notes are the only project log. `PLAN.md`, `PROGRESS.md`, `LEARN.md` and `LEARN.html` here are archived (2026-10-04); don't update them. When code changes, update the matching note in the vault's `03 Firmware/` in the same session.
 
-**Git:** this folder is a git repo (build output is ignored). Commit whenever a step works, with a message like `Stage 2: read DS18B20 temperature over UART`. Before risky changes, check `git status` is clean so the change can be undone with `git restore`. Never force-push or rewrite history.
+**Git:** this folder is a git repo (build output is ignored). Commit whenever a step works, with a message like `Stage 2: read DS18B20 temperature over UART`. Before risky changes, check `git status` is clean so the change can be undone with `git restore`. After committing, `git push` to GitHub (private repo `Itsryuma/ELEC_PROJECT1`); if the push needs a login, ask Aniket to click the sync icon next to **main** in the status bar. Never force-push or rewrite history.
