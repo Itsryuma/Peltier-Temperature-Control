@@ -12,3 +12,7 @@ mx.scratch
 
 # Claude Code: your personal approvals stay local, shared rules are kept
 .claude/settings.local.json
+
+# Local assistant settings (not part of the project)
+CLAUDE.md
+.claude/
